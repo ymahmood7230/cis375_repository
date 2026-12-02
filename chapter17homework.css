@@ -1,0 +1,172 @@
+
+/* Chapter 17 - Website Deployment */
+
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+
+/* General page styles */
+body {
+    margin: 0;
+    font: 1rem/1.6 Arial, sans-serif;
+    background-color: #f5f7f5;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #24563c;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Flexbox navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background-color: #397b58;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 1.5rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+h2, h3 {
+    color: #24563c;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 1rem;
+}
+
+/* CSS Grid */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* Technology cards */
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px #0002;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Resources section */
+.resources {
+    background-color: #e0eee4;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Button styling */
+.button {
+    display: inline-block;
+    background-color: #24563c;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #397b58;
+}
+
+/* Accessibility */
+a:focus-visible {
+    outline: 3px solid #0066cc;
+    outline-offset: 4px;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip:focus {
+    left: 1rem;
+    top: 1rem;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    z-index: 10;
+}
+
+/* Footer */
+footer {
+    background-color: #24563c;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+footer a {
+    color: white;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .card, .button {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
